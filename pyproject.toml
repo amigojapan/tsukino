@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tsukino"
+version = "0.1.1"
+description = "Tsukino project"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "rad-tui-ide>=0.1.5"
+]
+
+[project.scripts]
+tsukino = "tsukino.tsukino:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tsukino"]
