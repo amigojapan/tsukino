@@ -84,7 +84,10 @@ pip install windows-curses
 
 first:
 macos and linux:
+```bash
 source rad-tui-ide/bin/activate
+```
+
 windows:
 ```powershell
 Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
