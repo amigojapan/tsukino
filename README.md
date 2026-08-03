@@ -27,7 +27,6 @@ cd ~
 python3 -m venv rad-tui-ide
 source rad-tui-ide/bin/activate
 pip install tsukino
-rad-tui-ide
 ```
 *(Note: For Arch, Fedora, or other distributions, use your respective package manager like `pacman` or `dnf` to install Python 3.)*
 
@@ -94,9 +93,9 @@ Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 
 ```bash
 tsukino filename.py
-
+```
 
 or
-
+```bash
 tsukino filename.txt
 ```
